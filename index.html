@@ -26,14 +26,12 @@
 
         <form>
             <label for="site-search">Search within article:</label>
-            <div>
-                <input
+            <input
                 type="search"
                 id="mySearch"
                 name="q"
                 placeholder="Enter keyword..." />
-                <button>Search</button>
-            </div>
+            <button>Search</button>
         </form>
 
         <section id="abstract">
@@ -99,11 +97,145 @@
                 <code>./qed_control --mode entangle --temp 77K --pressure 1.21GPa --duration 00:04:30 --output run_2025-06-12.json</code> <br />
                 Use <kbd>Ctrl</kbd> + <kbd>C</kbd> to cancel in the terminal if you need to abort the run.
             </details>
+
+            <picture>
+                <source srcset="/starbucks.jpg" width="400" height="300">
+                <img src="/starbucks.jpg" alt="Starbucks photo">
+            </picture>
+
         </section>
 
-        
+        <section id="results">
+            <h2>3. Results</h2>
+            <h3>3.1 Productivity Metrics</h3>
+            <p>Analysis revealed significant improvements across all measured parameters:</p>
 
+            <table>
+                <caption>
+                    Table 1: Productivity improvements by group
+                </caption>
+                <colgroup>
+                    <col />
+                    <col span="2" class="metric" />
+                    <col span="2" class="control" />
+                    <col span="2" class="quantum" />
+                    <col span="2" class="placebo" />
+                    <col span="2" class="p-value" />
+                </colgroup>
+                <tr>
+                    <th scope="col" width="300">Metric</th>
+                    <th scope="col" width="200">Control</th>
+                    <th scope="col" width="200">Quantum</th>
+                    <th scope="col" width="200">Placebo</th>
+                    <th scope="col" width="200"><var>p</var>-value</th>
+                </tr>
+                <tr>
+                    <td>Task Completion Rate (%)</td>
+                    <td>62.3 &plusmn; 5.1</td>
+                    <td>91.8 &plusmn; 3.2</td>
+                    <td>64.1 &plusmn; 4.8</td>
+                    <td>&#60;0.001</td>
+                </tr>
+                <tr>
+                    <td>Error Rate (%)</td>
+                    <td>8.7 &plusmn; 1.2</td>
+                    <td>2.1 &plusmn; 0.4</td>
+                    <td>8.3 &plusmn; 1.1</td>
+                    <td>&#60;0.001</td>
+                </tr>
+                <tr>
+                    <td>Meeting Efficiency (units)</td>
+                    <td>3.2 &plusmn; 0.8</td>
+                    <td>8.9 &plusmn; 0.6</td>
+                    <td>3.4 &plusmn; 0.7</td>
+                    <td>&#60;0.001</td>
+                </tr>
+            </table>
+
+            <h3>3.2 Temporal Analysis</h3>
+            <p>The quantum entanglement effect showed remarkable persistence throughout the workday. Peak productivity occurred at <time datetime="10:47">10:47 AM</time>, with sustained efects until <time datetime="16:23">4:23 PM</time>.</p>
+            <figure>
+                <img src="graph.png" alt="graph" />
+                <figcaption><b>Figure 2:</b> Temporal distribution of productivity enhancement. The shaded region indicates the quantum coherence window.</figcaption>
+            </figure>
+        </section>
+
+        <section id="discussion">
+            <h2>4. Discussion</h2>
+            <p>Our findings support the hypothesis that quantum entanglement can be maintained in biological systems at room temperature, contrary to conventional wisdom. The mechanism appears to involve resonance between caffeine molecules and neural microtubules.</p>
+            <aside>
+                <h3>Note on Safety</h3>
+                <p>No adverse effects were observed during the study period. However, three participants reported experiencing "temporal displacement sensations" which resolved spontaneously.</p>
+            </aside>
+        </section>
+
+        <section id="conclusions">
+            <h2>5. Conclusions</h2>
+            <p>This study demonstrates that quantum-entangled coffee represents a viable approach to enhancing workplace productivity. Key findings include:</p>
+            <ul>
+                <li>Quantum coherence can be maintained in coffee for up to 5 minutes post-brewing</li>
+                <li>Entangled caffeine molecules produce measurable improvements in cognitive function</li>
+                <li>The Afternoon Paradox can be overcome through quantum mechanical principles</li>
+            </ul>
+            <p>Future work will explore the possibility of quantum tea and investigate whether decaf coffee exists in a state of quantum superposition until observed.</p>
+        </section>
+
+        <section id="references">
+            <h2>References</h2>
+            <ol>
+                <li>Smith, J. "A Brief History of Caffeine Addiction." <i>Journal of Procrastination Studies</i>, vol. 42, 2020, pp. 123-145.</li>
+                <li>Johnson, K., et al. "Quantum Superposition in Beverage Sciences." <i>Physical Review Coffee</i>, vol. 13, 2024, pp. 456-478.</li>
+                <li>Chen, L. "Temporal Mechanics of Office Productivity." <i>Annals of Corporate Physics</i>, vol. 7, 2023, pp. 89-101.</li>
+            </ol>
+        </section>
+
+        <section id="feedback">
+            <form id="feedback-form">
+                <fieldset>
+                    <legend>Quick Feedback</legend>
+
+                    <label for="coffee-options">Favorite Coffee:</label>
+                    <select id="coffee-options-options">
+                        <optgroup label="Common Coffee">
+                            <option>Latte</option>
+                            <option>Mocha</option>
+                            <option>Black</option>
+                            <option>White Chocolate</option>
+                        </optgroup>
+                        <optgroup label="Rare Coffee"></optgroup>
+                            <option>Ube Matcha Lattee</option>
+                            <option>Brain Improvement Coconut Coffee (yes i did see this irl before)</option>
+                    </select>
+                    <br />
+                    <label for="fav-keyword">Coolest-sounding keyword:</label>
+                    <input list="fav-keywords" id="fav-keyword" name="fav-keyword" placeholder="type or choose"/>
+
+                    <datalist id="fav-keywords">
+                        <option value="quantum entanglement"></option>
+                        <option value="productivity paradox"></option>
+                        <option value="corporate physics"></option>
+                    </datalist>
+                    <br />
+                    <button type="submit" form="feedback-form" value="Submit">
+                        Submit
+                    </button>
+                </fieldset>
+            </form>
+        </section>
     </main>
+
+    <footer>
+        <hr />
+        <pre><i>
+Correspondence should be directed to:
+Dr. Wilhelmina Quark
+Department of Applied Caffeination, Globocorp Research Institute
+42 Quantum Way, New New York, NY 10001
+<address><a href="wquark@globocorp.com">wquark@globocorp.com</a></address>
+        </i></pre>
+
+        <p>&copy; 2025 Globocorp Research Institute. This research was funded by Grant #QC-2025-42 from the Department of Applied Caffeination</p>
+    </footer>
 
 </body>
 
